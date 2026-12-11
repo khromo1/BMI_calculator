@@ -1,13 +1,13 @@
 {
   "name": "assignment1",
   "version": "1.0.0",
-  "description": "for backend course",
+  "description": "bmi calculator for backend course",
   "license": "ISC",
-  "author": "Temirlan",
+  "author": "Temirlan Tynybekov",
   "type": "commonjs",
-  "main": "index.js",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
   "dependencies": {
     "express": "^5.3.0"
