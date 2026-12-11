@@ -5,7 +5,7 @@ function calculateBmi(weight, height) {
 function getCategory(bmi) {
     if (bmi < 18.5) return {label: 'Underweight', css: 'underweight'};
     if (bmi < 25) return {label: 'Normal weight', css: 'normal'};
-    if (bmi > 30) return {label: 'Overweight', css: 'overweight'};
+    if (bmi < 30) return {label: 'Overweight', css: 'overweight'};
     return {label: 'Obese', css: 'obese'};
 }
 
